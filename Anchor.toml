@@ -1,0 +1,19 @@
+[features]
+seeds = false
+skip-lint = false
+[programs.localnet]
+nft_staking = "54iGm3APgEKGbx3mfwDMEZ9qKn8goPYmyvumBuzm1rGX"
+[programs.devnet]
+nft_staking = "54iGm3APgEKGbx3mfwDMEZ9qKn8goPYmyvumBuzm1rGX"
+[programs.mainnet]
+nft_staking = "54iGm3APgEKGbx3mfwDMEZ9qKn8goPYmyvumBuzm1rGX"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/home/keypair.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/test.ts"
